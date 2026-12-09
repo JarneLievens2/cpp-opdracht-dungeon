@@ -1,0 +1,13 @@
+# Qt Creator instellingen
+.qtcreator/
+*.user
+
+# Gegenereerde buildbestanden
+build/
+cmake-build-*/
+
+# CMake gegenereerde bestanden
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
