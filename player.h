@@ -4,6 +4,7 @@
 #include "character.h"
 #include "inventory.h"
 #include "equipment.h"
+#include <cstddef>
 
 #include <QPointF>
 
@@ -14,6 +15,13 @@ public:
            const QPointF& position = QPointF());
 
     void move(const QPointF& direction, qreal deltaTime);
+
+    virtual void takeDamage(int amount) override;
+
+    bool equipMainWeapon(std::size_t inventoryIndex);
+    bool equipSecondaryWeapon(std::size_t inventoryIndex);
+    bool equipArmor(std::size_t inventoryIndex);
+    bool equipShield(std::size_t inventoryIndex);
 
     Inventory& getInventory();
     const Inventory& getInventory() const;
