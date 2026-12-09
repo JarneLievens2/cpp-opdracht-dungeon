@@ -42,7 +42,12 @@ void Character::heal(int amount)
     if (amount <= 0)
         return;
 
-    health = std::min(maxHealth, health + amount);
+    const int missingHealth = maxHealth - health;
+
+    if (amount >= missingHealth)
+        health = maxHealth;
+    else
+        health += amount;
 }
 
 bool Character::isAlive() const

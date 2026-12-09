@@ -8,6 +8,10 @@
 
 #include <QPointF>
 
+// Vereiste 4: 4. useful and correct inheritance (explain why)
+// Player erft van Character en hergebruikt daardoor de algemene eigenschappen
+// en functies voor gezondheid, beweging en positie. Player voegt daar
+// eigen functionaliteit aan toe, zoals Inventory en Equipment.
 class Player : public Character
 {
 public:
@@ -16,7 +20,7 @@ public:
 
     void move(const QPointF& direction, qreal deltaTime);
 
-    virtual void takeDamage(int amount) override;
+    void takeDamage(int amount) override;
 
     bool equipMainWeapon(std::size_t inventoryIndex);
     bool equipSecondaryWeapon(std::size_t inventoryIndex);

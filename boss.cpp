@@ -21,11 +21,16 @@ bool Boss::isCheckpointBoss() const
 void Boss::updateBehavior(const Player& player, qreal deltaTime)
 {
     const QPointF direction = player.getPosition() - getPosition();
-
     const qreal distance = std::hypot(direction.x(), direction.y());
 
     if (distance > getDetectionRange() || distance <= getAttackRange())
         return;
 
+    const qreal normalSpeed = getMovementSpeed();
+
+    const qreal speedMultiplier = checkpointBoss ? 1.75 : 1.25;
+
+    setMovementSpeed(normalSpeed * speedMultiplier);
     moveInDirection(direction, deltaTime);
+    setMovementSpeed(normalSpeed);
 }
