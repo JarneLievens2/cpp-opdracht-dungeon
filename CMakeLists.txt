@@ -11,6 +11,13 @@ qt_add_executable(Cpp_opdracht_dungeon
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    character.h character.cpp
+    player.h player.cpp
+    enemy.h enemy.cpp
+    chaser.h chaser.cpp
+    shooter.h shooter.cpp
+    charger.h charger.cpp
+    boss.h boss.cpp
 )
 
 target_link_libraries(Cpp_opdracht_dungeon
