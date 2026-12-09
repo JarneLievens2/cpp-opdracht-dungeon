@@ -23,6 +23,8 @@ public:
 
     bool isAlive() const;
 
+    void heal(int amount);
+
     int getHealth() const;
     int getMaxHealth() const;
     qreal getMovementSpeed() const;

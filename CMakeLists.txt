@@ -18,6 +18,11 @@ qt_add_executable(Cpp_opdracht_dungeon
     shooter.h shooter.cpp
     charger.h charger.cpp
     boss.h boss.cpp
+    item.h item.cpp
+    weapon.h weapon.cpp
+    armor.h armor.cpp
+    shield.h shield.cpp
+    potion.h potion.cpp
 )
 
 target_link_libraries(Cpp_opdracht_dungeon

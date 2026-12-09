@@ -37,6 +37,14 @@ void Character::takeDamage(int amount)
     health = std::max(0, health - amount);
 }
 
+void Character::heal(int amount)
+{
+    if (amount <= 0)
+        return;
+
+    health = std::min(maxHealth, health + amount);
+}
+
 bool Character::isAlive() const
 {
     return health > 0;
