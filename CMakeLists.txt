@@ -26,6 +26,7 @@ qt_add_executable(Cpp_opdracht_dungeon
     inventory.h inventory.cpp
     equipment.h equipment.cpp
     room.h room.cpp
+    charactergraphicsitem.h charactergraphicsitem.cpp
 )
 
 target_link_libraries(Cpp_opdracht_dungeon
