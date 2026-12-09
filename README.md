@@ -1,14 +1,18 @@
 # Dungeon Rogue
 
-## About
-A 2D fantasy roguelike game developed in C++ using Qt.
+## Over het project
+Een 2D fantasy roguelike-game gemaakt in C++ met Qt.
 
-## Project goals
-- Explore randomly assembled dungeons.
-- Fight different enemies and bosses.
-- Collect weapons, armor and items.
-- Upgrade equipment.
-- Unlock permanent checkpoints.
+## Doel van het project
+- Dungeons verkennen met willekeurig gecombineerde kamers.
+- Verschillende vijanden en eindbazen verslaan.
+- Wapens, schilden, armor en andere voorwerpen verzamelen.
+- Uitrusting verbeteren.
+- Permanente checkpoints vrijspelen.
+- Een veilige basis gebruiken om de uitrusting te beheren.
 
-## UML Diagram
-The complete UML diagram will be added here.
+## UML-diagram
+Het volledige UML-diagram van het geplande project komt hier.
+
+## Installatie en uitvoering
+Wordt later aangevuld.
