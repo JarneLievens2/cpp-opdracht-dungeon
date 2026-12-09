@@ -23,6 +23,8 @@ qt_add_executable(Cpp_opdracht_dungeon
     armor.h armor.cpp
     shield.h shield.cpp
     potion.h potion.cpp
+    inventory.h inventory.cpp
+    equipment.h equipment.cpp
 )
 
 target_link_libraries(Cpp_opdracht_dungeon

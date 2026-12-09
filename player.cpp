@@ -1,5 +1,4 @@
 #include "player.h"
-#include <cmath>
 
 Player::Player(int maxHealth, qreal movementSpeed,
                const QPointF& position)
@@ -10,4 +9,24 @@ Player::Player(int maxHealth, qreal movementSpeed,
 void Player::move(const QPointF& direction, qreal deltaTime)
 {
     moveInDirection(direction, deltaTime);
+}
+
+Inventory& Player::getInventory()
+{
+    return inventory;
+}
+
+const Inventory& Player::getInventory() const
+{
+    return inventory;
+}
+
+Equipment& Player::getEquipment()
+{
+    return equipment;
+}
+
+const Equipment& Player::getEquipment() const
+{
+    return equipment;
 }
